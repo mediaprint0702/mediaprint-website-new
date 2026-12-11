@@ -9,3 +9,7 @@ The website includes Offset, Flex and Digital machine reference photographs. The
 The selected MediaPrint Google Business Profile photographs are embedded from public Google-hosted image URLs. They require an internet connection. The public profile exposes video preview thumbnails, but not downloadable MP4 files. The video cards link back to the Google profile. To play videos directly on the website, place your original MP4 files in assets and add them to the page.
 
 Customer review text is reproduced from the public MediaPrint profile.
+
+
+VERSION 6 GALLERY UPDATE
+The homepage now has one unified horizontal gallery carousel. Profile work photos and video preview cards appear together in this single gallery. Use arrow controls on desktop and swipe on touch devices. Customer reviews remain in their own dedicated section for clear information hierarchy. The Google-hosted image/video preview URLs require an internet connection.
