@@ -1,7 +1,11 @@
-MEDIAPRINT WEBSITE
+MEDIAPRINT WEBSITE PACKAGE
 
-Upload the contents of this folder to the ROOT of your GitHub repository. Keep index.html beside the assets folder.
+Upload index.html, services.html, contact.html and the complete assets folder to the root of your GitHub Pages repository.
 
-Pages: index.html (Home), services.html (Services), contact.html (Contact & Location).
+Logo: assets/mediaprint-logo.png is a PNG export of the supplied MediaPrint logo artwork; it has not been redesigned or recoloured.
 
-Opening animation: geometric lines draw in, the supplied original pattern reveals, then the intro fades away and the landing page appears. The logo is intentionally not shown in the opening animation; it remains in the website header and footer.
+The website includes Offset, Flex and Digital machine reference photographs. These are illustrative third-party images and do not claim to show machines owned by MediaPrint. Source websites are linked in the image credits section of the page source.
+
+The selected MediaPrint Google Business Profile photographs are embedded from public Google-hosted image URLs. They require an internet connection. The public profile exposes video preview thumbnails, but not downloadable MP4 files. The video cards link back to the Google profile. To play videos directly on the website, place your original MP4 files in assets and add them to the page.
+
+Customer review text is reproduced from the public MediaPrint profile.
