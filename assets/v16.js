@@ -1,0 +1,1 @@
+(()=>{const intro=document.getElementById('mpIntro');if(!intro)return;const close=()=>{intro.classList.add('is-leaving');window.setTimeout(()=>intro.remove(),900)};const skip=document.getElementById('mpIntroSkip');skip?.addEventListener('click',close);window.setTimeout(close,4400);})();
