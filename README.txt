@@ -1,9 +1,9 @@
-MEDIAPRINT WEBSITE — VERSION 19
+MediaPrint Website v19 – Approved refinement
 
-Fresh rebuild with burgundy #4B1021, wine #6A2035 and warm champagne #F6EBDD. Includes animated warm opening screen, staggered headline reveals, scroll reveals, service detail pages, hover-to-play video inspiration gallery, supplied client logos, testimonials and a stylised 3D location illustration with live Google Maps directions.
+This is the Version 19 responsive website with requested typography, footer logo, contact icons and dimensional landmark map refinements.
+Open index.html in a browser. All pages share the same responsive stylesheet.
+The location map is an illustrative 3D neighbourhood visualization, not a surveyed map; use Google Maps for exact navigation.
 
-Pages: index.html, services.html, contact.html, and service-*.html.
 
-Media note: Inspiration clips are local video files. They are included as user-selected Pinterest inspiration assets; verify permission/licensing before public commercial use. Product photos in user-uploads are supplied assets. Client logos remain in original files/colours.
-
-Open index.html or upload the folder contents to GitHub Pages.
+CLIENT LOGOS UPDATE
+Six previously text-only client entries now display logo artwork: SVS Developers (Guntur), SEIL Energy India (formerly Sembcorp Energy India), Deloitte, Tech Mahindra, MSN Laboratories and Aaditri Group. These six are referenced from official company media/brand sources where available, and published logo sources otherwise. Internet connection is required to load these six remote image assets.
