@@ -1,0 +1,19 @@
+
+/* v14: subtle MediaPrint watermark over illustrative product photography only */
+.mp-watermarked-image{position:relative;display:block;width:100%;overflow:hidden;line-height:0;background:#f1f0eb}
+.mp-watermarked-image img{display:block;width:100%;height:auto}
+.mp-photo-watermark{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%) rotate(-24deg);font:800 12px/1 Manrope,Arial,sans-serif;letter-spacing:.24em;color:rgba(255,255,255,.52);text-shadow:0 1px 3px rgba(0,0,0,.18);white-space:nowrap;pointer-events:none;z-index:4;opacity:.5}
+.v12-feature .mp-photo-watermark{font-size:clamp(11px,1vw,16px);color:rgba(255,255,255,.6);opacity:.3;z-index:2}
+.v12-feature-shade{z-index:1}
+.v12-feature-number,.v12-feature-title,.v12-feature-arrow{z-index:3}
+.v12-catalogue-grid .mp-watermarked-image img{aspect-ratio:1.15/1;object-fit:cover}
+.v12-product-strip .mp-watermarked-image img{aspect-ratio:1/1.08;object-fit:cover}
+.v12-signage-image .mp-watermarked-image,.v12-work-grid .mp-watermarked-image{height:100%}
+.v12-signage-image .mp-watermarked-image img,.v12-work-grid .mp-watermarked-image img{height:100%;object-fit:cover}
+.v13-client img{max-width:100%;width:auto;height:58px;max-height:58px;object-fit:contain;mix-blend-mode:multiply}
+.v13-client img[src$="vasavi-power.jpg"]{height:42px;max-height:42px;mix-blend-mode:normal;object-fit:contain;background:#f26a21;padding:5px 9px;box-sizing:border-box}
+.v13-client img[src$="asa-bhanu.svg"]{height:62px;max-height:62px;mix-blend-mode:normal}
+.v13-client img[src$="maytri-group.png"]{max-height:65px}
+@media(max-width:650px){.mp-photo-watermark{font-size:10px}.v13-client img[src$="vasavi-power.jpg"]{height:38px}}
+
+.v12-hero{position:relative}.v12-hero .mp-hero-watermark{position:absolute;left:50%;top:55%;z-index:2;transform:translate(-50%,-50%) rotate(-24deg);font-size:clamp(15px,2vw,24px);letter-spacing:.3em;opacity:.24;color:rgba(255,255,255,.78);text-shadow:0 1px 4px rgba(0,0,0,.25)}

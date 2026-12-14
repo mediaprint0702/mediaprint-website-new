@@ -1,0 +1,2 @@
+// Small reveal motion; respects reduced-motion preferences.
+(()=>{const items=document.querySelectorAll('.v12-feature,.v12-product-strip article,.v12-process-grid article');if(!('IntersectionObserver'in window)||window.matchMedia('(prefers-reduced-motion: reduce)').matches)return;items.forEach(el=>el.classList.add('v12-reveal'));const io=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('is-visible');io.unobserve(e.target)}}),{threshold:.12});items.forEach(el=>io.observe(el));})();
