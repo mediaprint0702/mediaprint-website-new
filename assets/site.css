@@ -413,9 +413,9 @@ body{background:var(--mp-paper);color:var(--mp-ink)}
 .service-category-main .service-image{min-height:315px}
 .service-image:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.02),rgba(0,0,0,.12));transition:background .35s}
 .service-category:hover .service-image:after{background:rgba(0,0,0,.02)}
-.service-image-print{background-image:url('https://images.unsplash.com/photo-1586075010923-2dd4570fb338?auto=format&fit=crop&w=1400&q=85')}
-.service-image-large{background-image:url('https://images.unsplash.com/photo-1531058020387-3be344556be6?auto=format&fit=crop&w=1200&q=85')}
-.service-image-signage{background-image:url('https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1200&q=85')}
+.service-image-print{background-image:none;}
+.service-image-large{background-image:none;}
+.service-image-signage{background-image:none;}
 .service-category-copy{padding:26px 25px 30px;display:flex;flex-direction:column;flex:1}
 .service-category-meta{display:flex;justify-content:space-between;gap:12px;color:#85847d;font-size:8px;letter-spacing:.13em;font-weight:700}
 .service-category-meta span:last-child{text-align:right}

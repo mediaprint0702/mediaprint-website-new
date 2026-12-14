@@ -38,4 +38,4 @@ body.v12{margin:0;background:var(--v-paper);color:var(--v-ink);font-family:'DM S
 @media(max-width:650px){.v13-client-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px;}.v13-client{min-height:100px;padding:12px 8px;}.v13-client img{height:48px;max-height:48px;}.v13-wordmark strong{font-size:16px;}.v12-map-pop{width:230px;}}
 
 /* v13: free stock image source for printmaking visual */
-.v12-hero-photo{background-image:url("https://images.pexels.com/photos/5641955/pexels-photo-5641955.jpeg?auto=compress&cs=tinysrgb&w=2000") !important;background-size:cover;background-position:center 58%;}
+.v12-hero-photo{background-image:none;background-size:cover;background-position:center 58%;}
