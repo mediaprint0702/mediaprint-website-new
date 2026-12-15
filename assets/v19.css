@@ -91,3 +91,20 @@
  .mp-block-a,.mp-block-e{transform:scale(.72) skewY(-17deg)}
  .mp-block-b,.mp-block-c,.mp-block-d,.mp-block-f{transform:scale(.72) skewY(-17deg) rotate(4deg)}
 }
+
+/* v23: exact live map; no invented roads or guessed pin placement */
+.mp-accurate-map{position:relative;background:#f6ebdd;border:1px solid rgba(75,16,33,.16);padding:clamp(14px,2vw,26px);box-shadow:0 22px 55px rgba(39,8,20,.10)}
+.mp-map-heading{display:flex;justify-content:space-between;align-items:end;gap:20px;padding:0 0 16px;color:#4B1021}
+.mp-map-heading span,.mp-map-landmarks>span{font:11px "FS Siena",serif;letter-spacing:.16em;color:#7b5360}
+.mp-map-heading b{font:600 clamp(18px,2vw,26px) "TT Ramillas",Georgia,serif}
+.mp-google-map{height:clamp(360px,42vw,620px);position:relative;overflow:hidden;background:#e8e2d8;border:1px solid rgba(75,16,33,.16)}
+.mp-google-map iframe{width:100%;height:100%;border:0;display:block}
+.mp-map-location-card{position:absolute;left:18px;bottom:18px;display:flex;flex-direction:column;gap:6px;max-width:min(340px,calc(100% - 36px));padding:18px 20px;background:#4B1021;color:#F6EBDD;box-shadow:0 12px 35px rgba(31,5,15,.3);border-top:3px solid #c7a77b}
+.mp-map-location-card small{font:10px "FS Siena",serif;letter-spacing:.16em;color:#e2c9ad}
+.mp-map-location-card strong{font:700 22px "TT Ramillas",Georgia,serif}
+.mp-map-location-card span{font:13px "FS Siena",serif;color:#f6ebdd}
+.mp-map-location-card a{font:11px "FS Siena",serif;letter-spacing:.1em;color:#fff;text-decoration:none;border-bottom:1px solid #c7a77b;width:max-content;padding:8px 0 4px;margin-top:5px}
+.mp-map-landmarks{display:flex;align-items:center;gap:10px 20px;flex-wrap:wrap;padding:16px 4px 2px;color:#4B1021}
+.mp-map-landmarks a{font:13px "FS Siena",serif;color:#4B1021;text-decoration:none;border-bottom:1px solid rgba(75,16,33,.35);padding-bottom:4px}
+.mp-map-landmarks a:hover{color:#9a5269;border-color:#9a5269}
+@media(max-width:700px){.mp-map-heading{align-items:start;flex-direction:column;gap:7px}.mp-google-map{height:440px}.mp-map-location-card{left:10px;bottom:10px;padding:12px 14px}.mp-map-location-card strong{font-size:19px}.mp-map-location-card span{font-size:11px}.mp-map-landmarks{gap:10px 14px}.mp-map-landmarks a{font-size:12px}}
