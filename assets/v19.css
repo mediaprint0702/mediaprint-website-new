@@ -42,3 +42,52 @@
 .client-note{font-size:12px;line-height:1.7}
 @media(max-width:900px){.client-grid{grid-template-columns:repeat(3,1fr)}}
 @media(max-width:580px){.contact-cards article{padding:25px}.contact-cards h3{font-size:21px}.contact-cards a,.contact-cards p{font-size:14px}.map-clean{height:410px}.map-clean .map-label{font-size:8px;padding:9px 10px}.map-clean .destination-card{width:175px;padding:13px}.map-clean .destination-card b{font-size:14px}.map-clean .destination-card small{font-size:10px}.map-clean .ml4{right:4%;bottom:20%}.map-clean .ml5{left:40%;top:25%}.map-bottom{font-size:8px;padding:13px 10px}.footer p,.footer a,.footer b{font-size:13px}.footer small{font-size:11px}.client-grid{grid-template-columns:repeat(2,1fr)}}
+
+/* MediaPrint v22: landmark-first isometric neighborhood map */
+.mp-neighbourhood-map{height:560px;background:radial-gradient(ellipse at 50% 45%,#7b334b 0%,#572035 48%,#35101f 100%);border:1px solid rgba(246,235,221,.28);perspective:1100px}
+.mp-neighbourhood-map .map-topline{color:#f6ebdd;z-index:8}
+.mp-map-canvas{position:absolute;inset:0;overflow:hidden;background:
+ radial-gradient(ellipse at 15% 15%,rgba(246,235,221,.09),transparent 35%),
+ linear-gradient(135deg,rgba(32,5,16,.25),transparent 55%)}
+.mp-map-canvas:before{content:"";position:absolute;inset:-18%;background-image:linear-gradient(28deg,transparent 48.8%,rgba(246,235,221,.16) 49.3%,rgba(246,235,221,.16) 50%,transparent 50.5%),linear-gradient(118deg,transparent 48.8%,rgba(246,235,221,.13) 49.3%,rgba(246,235,221,.13) 50%,transparent 50.5%);background-size:180px 150px;transform:rotateX(54deg) rotateZ(-9deg) scale(1.22);opacity:.8}
+.mp-map-road{position:absolute;z-index:1;background:linear-gradient(180deg,#f8eddb,#dfc8b3);border:1px solid rgba(75,16,33,.25);box-shadow:0 9px 0 rgba(24,5,13,.24),0 16px 22px rgba(18,4,10,.18);transform-style:preserve-3d}
+.mp-map-road span{position:absolute;background:#4b1021;color:#f6ebdd;padding:7px 12px;font:11px "FS Siena",serif;letter-spacing:.12em;white-space:nowrap;box-shadow:0 4px 10px #21071355}
+.mp-road-main{height:48px;width:120%;left:-10%;top:49%;transform:rotate(-18deg) skewX(-8deg)}
+.mp-road-main span{left:48%;top:-29px}
+.mp-road-hospital{height:34px;width:115%;left:-8%;top:68%;transform:rotate(17deg)}
+.mp-road-hospital span{left:12%;top:-27px}
+.mp-road-redhills{height:30px;width:90%;left:12%;top:26%;transform:rotate(31deg)}
+.mp-road-redhills span{right:14%;top:-28px}
+.mp-road-cross{height:130%;width:34px;left:56%;top:-15%;transform:rotate(8deg)}
+.mp-map-block{position:absolute;z-index:2;background:linear-gradient(145deg,#9b6b70,#6c3548);border:1px solid rgba(246,235,221,.42);box-shadow:10px 12px 0 rgba(28,5,15,.35),inset 0 1px rgba(255,255,255,.24);transform:skewY(-17deg) rotate(4deg)}
+.mp-block-a{left:12%;top:20%;width:120px;height:82px}.mp-block-b{left:31%;top:61%;width:150px;height:90px}
+.mp-block-c{right:14%;top:20%;width:145px;height:96px}.mp-block-d{right:28%;bottom:10%;width:112px;height:76px}
+.mp-block-e{left:5%;bottom:8%;width:100px;height:70px}.mp-block-f{right:4%;bottom:8%;width:130px;height:84px}
+.mp-map-green{position:absolute;z-index:3;background:linear-gradient(145deg,#c7d1b1,#91a17f);color:#314b39;border:1px solid #e0e8d3;border-radius:14px;padding:14px 18px;font:10px "FS Siena",serif;letter-spacing:.12em;box-shadow:0 8px 0 #4b102166,0 14px 20px #1d071a33;transform:rotate(-12deg)}
+.mp-green-a{left:6%;top:13%}.mp-green-b{right:6%;bottom:17%}
+.mp-map-landmark{position:absolute;z-index:5;display:flex;flex-direction:column;gap:4px;padding:10px 13px;background:rgba(246,235,221,.96);color:#4b1021;border-left:4px solid #a97846;box-shadow:0 8px 22px #1c071c44;max-width:220px}
+.mp-map-landmark b{font:800 12px "FS Siena",serif;letter-spacing:.04em}
+.mp-map-landmark small{font:11px "FS Siena",serif;color:#715d5d}
+.mp-landmark-mnj{left:29%;top:39%}.mp-landmark-ss{right:8%;top:53%}.mp-landmark-nil{left:8%;bottom:17%}
+.mp-map-pin{position:absolute;z-index:7;left:54%;top:44%;width:24px;height:24px;transform:translate(-50%,-50%)}
+.mp-pin-ring{position:absolute;inset:-17px;border:2px solid rgba(246,235,221,.72);border-radius:50%;animation:mpMapPulse 2.2s infinite}
+.mp-pin-core{position:absolute;inset:0;background:#f6ebdd;border:7px solid #4b1021;border-radius:50%;box-shadow:0 0 0 7px rgba(246,235,221,.32),0 8px 16px #1a0618}
+.mp-map-pin b,.mp-map-pin small{position:absolute;left:31px;white-space:nowrap;color:#f6ebdd;text-shadow:0 2px 5px #1d0614}
+.mp-map-pin b{top:-7px;font:800 13px "FS Siena",serif;letter-spacing:.12em}
+.mp-map-pin small{top:13px;font:10px "FS Siena",serif;letter-spacing:.08em}
+.mp-map-area{position:absolute;z-index:4;color:rgba(246,235,221,.72);font:10px "FS Siena",serif;letter-spacing:.2em}
+.mp-area-red{left:19%;bottom:9%}.mp-area-hyd{right:7%;top:15%}
+.mp-map-north{position:absolute;z-index:8;right:26px;top:65px;color:#f6ebdd;font:12px "FS Siena",serif}
+.mp-neighbourhood-map+.map-bottom{background:#4B1021}
+.footer>a img{width:220px;max-height:82px;object-fit:contain;object-position:left center}
+@keyframes mpMapPulse{0%,100%{transform:scale(.8);opacity:.7}50%{transform:scale(1.45);opacity:.15}}
+@media(max-width:700px){
+ .mp-neighbourhood-map{height:480px}
+ .mp-map-road span{font-size:9px;padding:6px 8px}
+ .mp-map-landmark{padding:7px 9px;max-width:155px}
+ .mp-map-landmark b{font-size:9px}.mp-map-landmark small{font-size:8px}
+ .mp-landmark-mnj{left:22%;top:39%}.mp-landmark-ss{right:3%;top:55%}.mp-landmark-nil{left:3%;bottom:15%}
+ .mp-map-pin{left:52%;top:46%}.mp-map-pin b{font-size:10px}.mp-map-pin small{font-size:8px}
+ .mp-block-a,.mp-block-e{transform:scale(.72) skewY(-17deg)}
+ .mp-block-b,.mp-block-c,.mp-block-d,.mp-block-f{transform:scale(.72) skewY(-17deg) rotate(4deg)}
+}

@@ -54,3 +54,10 @@ p{font-size:16px;line-height:1.72}
  nav a,.nav-cta,.btn,button{font-size:14px}
 }
 @media(prefers-reduced-motion:reduce){.mp-slide,.mp-arrow,.mp-dots button{transition:none}}
+
+
+/* v22 banner: consistent frame ratio, no stretched artwork */
+.mp-banner-slider{height:auto!important;min-height:0!important;max-height:none!important;aspect-ratio:16/9;width:100%;background:#2a0a16}
+.mp-slides,.mp-slide{height:100%}
+.mp-slide img{width:100%;height:100%;object-fit:cover;object-position:center}
+@media(max-width:700px){.mp-banner-slider{height:auto!important;min-height:0!important;max-height:none!important;aspect-ratio:16/9}.mp-slide img{object-fit:cover}}
