@@ -79,3 +79,25 @@ p{font-size:16px;line-height:1.72}
  .mp-banner-slider .mp-dots{gap:5px}
  .mp-banner-slider .mp-dots button{width:12px}.mp-banner-slider .mp-dots button.is-active{width:22px}
 }
+
+/* v24: no blurred side-fill. Keep each supplied banner artwork intact and undistorted. */
+.mp-banner-slider.hero{background:
+ radial-gradient(ellipse at 50% 50%,rgba(128,48,69,.24),transparent 62%),
+ linear-gradient(105deg,#35101d 0%,#4B1021 18%,#4B1021 82%,#35101d 100%)!important;
+}
+.mp-banner-slider .mp-slide-bg{display:none!important}
+.mp-banner-slider .mp-slide-art{width:100%;height:100%;object-fit:contain!important;object-position:center center;background:transparent}
+.mp-banner-slider .mp-slide{background:
+ linear-gradient(90deg,transparent 0 12%,rgba(246,235,221,.035) 12.1%,transparent 12.3% 87.7%,rgba(246,235,221,.035) 87.9%,transparent 88%),
+ radial-gradient(ellipse at center,rgba(246,235,221,.035),transparent 72%);
+}
+.mp-banner-slider .mp-slider-controls{background:rgba(34,7,16,.78);border:1px solid rgba(246,235,221,.2)}
+
+/* v25: full-width panoramic banner artwork, composed from supplied MediaPrint visuals */
+.mp-banner-slider.hero{background:#4B1021!important;overflow:hidden}
+.mp-banner-slider .mp-slide{background:#4B1021!important;overflow:hidden}
+.mp-banner-slider .mp-slide-art{position:absolute;inset:0;width:100%;height:100%;object-fit:cover!important;object-position:center center;display:block}
+.mp-banner-slider .mp-slide-shade{background:linear-gradient(90deg,rgba(36,7,17,.13),transparent 25%,transparent 75%,rgba(36,7,17,.13))!important}
+@media(max-width:700px){
+ .mp-banner-slider .mp-slide-art{object-fit:cover!important;object-position:center center}
+}
