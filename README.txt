@@ -1,9 +1,14 @@
-MediaPrint Website v19 – Approved refinement
+MEDIAPRINT WEBSITE — VERSION 21
+Premium Burgundy & Champagne Edition
 
-This is the Version 19 responsive website with requested typography, footer logo, contact icons and dimensional landmark map refinements.
-Open index.html in a browser. All pages share the same responsive stylesheet.
-The location map is an illustrative 3D neighbourhood visualization, not a surveyed map; use Google Maps for exact navigation.
+This package is based on the approved Version 19 / Version 20 website structure.
+Updates:
+- Added the supplied TT Ramillas ExtraBold and Regular, Playball Regular, and FS Siena Regular font files.
+- Replaced the single homepage hero with a six-slide printing-services banner carousel using the user's supplied banner artwork.
+- Added the supplied large-format printer and Ricoh Pro C8310 equipment images in a production section.
+- Preserved the existing approved burgundy/champagne styling, page structure, client artwork/names, testimonials, contact details, and location map section.
+- Added responsive carousel controls and touch swipe support.
+- No MediaPrint video has been added; user said it is not available yet.
 
-
-CLIENT LOGOS UPDATE
-Six previously text-only client entries now display logo artwork: SVS Developers (Guntur), SEIL Energy India (formerly Sembcorp Energy India), Deloitte, Tech Mahindra, MSN Laboratories and Aaditri Group. These six are referenced from official company media/brand sources where available, and published logo sources otherwise. Internet connection is required to load these six remote image assets.
+Open index.html locally to preview. Upload the contents of this folder to the existing GitHub Pages website root.
+Note: Supplied typefaces are trial font files; confirm web embedding rights before public deployment.
