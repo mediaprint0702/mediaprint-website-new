@@ -1,0 +1,132 @@
+/* MediaPrint v27 — fit the complete supplied banner inside one desktop viewport.
+   Artwork is never cropped, stretched, duplicated, or blurred. */
+:root { --mp-banner-header-height: 78px; }
+.mp-banner-slider.hero {
+  position: relative !important;
+  display: block !important;
+  width: 100% !important;
+  height: calc(100vh - var(--mp-banner-header-height)) !important;
+  height: calc(100svh - var(--mp-banner-header-height)) !important;
+  min-height: 320px !important;
+  max-height: none !important;
+  aspect-ratio: auto !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  overflow: hidden !important;
+  background: #F6EBDD !important;
+}
+.mp-banner-slider .mp-slides {
+  position: absolute !important;
+  inset: 0 !important;
+  width: 100% !important;
+  height: 100% !important;
+  overflow: hidden !important;
+}
+.mp-banner-slider .mp-slide,
+.mp-banner-slider .mp-slide.is-active {
+  position: absolute !important;
+  inset: 0 !important;
+  display: block !important;
+  width: 100% !important;
+  height: 100% !important;
+  opacity: 0 !important;
+  visibility: hidden !important;
+  pointer-events: none !important;
+  z-index: 0 !important;
+  background: #F6EBDD !important;
+  transition: opacity .65s ease, visibility .65s ease !important;
+}
+.mp-banner-slider .mp-slide.is-active {
+  opacity: 1 !important;
+  visibility: visible !important;
+  pointer-events: auto !important;
+  z-index: 1 !important;
+}
+.mp-banner-slider .mp-slide-art {
+  position: absolute !important;
+  inset: 0 !important;
+  display: block !important;
+  width: 100% !important;
+  height: 100% !important;
+  max-width: none !important;
+  max-height: none !important;
+  object-fit: contain !important;
+  object-position: center center !important;
+  background: #F6EBDD !important;
+}
+.mp-banner-slider .mp-slide-bg,
+.mp-banner-slider .mp-slide-shade,
+.mp-banner-slider .mp-slide-caption { display: none !important; }
+.mp-banner-slider .mp-slider-controls {
+  position: absolute !important;
+  z-index: 5 !important;
+  right: clamp(12px, 2vw, 30px) !important;
+  bottom: clamp(12px, 1.8vh, 22px) !important;
+  left: auto !important;
+  display: flex !important;
+  align-items: center !important;
+  gap: 12px !important;
+  padding: 8px 12px !important;
+  border: 1px solid rgba(75,16,33,.18) !important;
+  border-radius: 999px !important;
+  background: rgba(246,235,221,.92) !important;
+  backdrop-filter: blur(8px);
+}
+.mp-banner-slider .mp-arrow {
+  width: 36px !important;
+  height: 36px !important;
+  border-color: rgba(75,16,33,.4) !important;
+  background: #4B1021 !important;
+  color: #F6EBDD !important;
+}
+.mp-banner-slider .mp-dots button { background: rgba(75,16,33,.35) !important; }
+.mp-banner-slider .mp-dots button.is-active { background: #4B1021 !important; }
+@media (max-width: 700px) {
+  :root { --mp-banner-header-height: 68px; }
+  .mp-banner-slider.hero {
+    height: auto !important;
+    min-height: 0 !important;
+    max-height: none !important;
+    aspect-ratio: auto !important;
+  }
+  .mp-banner-slider .mp-slides { position: relative !important; height: auto !important; }
+  .mp-banner-slider .mp-slides {
+    position: relative !important;
+    inset: auto !important;
+    height: auto !important;
+  }
+  .mp-banner-slider .mp-slide,
+  .mp-banner-slider .mp-slide.is-active {
+    position: relative !important;
+    inset: auto !important;
+    width: 100% !important;
+    height: auto !important;
+  }
+  .mp-banner-slider .mp-slide { display: none !important; }
+  .mp-banner-slider .mp-slide.is-active {
+    display: block !important;
+    opacity: 1 !important;
+    visibility: visible !important;
+  }
+  .mp-banner-slider .mp-slide-art {
+    position: relative !important;
+    inset: auto !important;
+    width: 100% !important;
+    height: auto !important;
+    aspect-ratio: auto !important;
+    object-fit: contain !important;
+  }
+  .mp-banner-slider .mp-slider-controls {
+    right: 8px !important;
+    bottom: 8px !important;
+    gap: 7px !important;
+    padding: 5px 7px !important;
+  }
+  .mp-banner-slider .mp-arrow { width: 29px !important; height: 29px !important; font-size: 15px !important; }
+  .mp-banner-slider .mp-dots { gap: 5px !important; }
+  .mp-banner-slider .mp-dots button { width: 11px !important; }
+  .mp-banner-slider .mp-dots button.is-active { width: 20px !important; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .mp-banner-slider .mp-slide { transition: none !important; }
+}
