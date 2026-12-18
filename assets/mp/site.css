@@ -157,3 +157,26 @@ input,select,textarea,.bar input{font:500 16px Montserrat,sans-serif}.logos div{
 @media(max-width:900px){.locgrid{grid-template-columns:1fr}}
 @media(max-width:700px){.mapbox svg text{font-size:20px;letter-spacing:0}}
 @media(max-width:700px){.mapbox .far{display:none}}
+
+/* press sequence: assemble, print, reveal name */
+#name{height:380vh}
+#word{top:max(15%,120px);font-size:clamp(56px,min(13vw,19vh),200px);opacity:0;will-change:transform,opacity}
+#rig{position:absolute;left:50%;bottom:11%;width:min(640px,94vw,70vh);aspect-ratio:6/5;transform:translateX(-50%)}
+#machine{position:absolute;inset:0;left:0;bottom:0;width:100%;transform:none;filter:drop-shadow(0 26px 26px rgba(0,0,0,.5))}
+#machine img{width:100%;height:100%}
+.tile{position:absolute;background-repeat:no-repeat;will-change:transform,opacity}
+.sheet{position:absolute;left:0;top:0;width:27%;border:4px solid #fff;background:#fff;box-shadow:0 14px 30px rgba(0,0,0,.45);opacity:0;pointer-events:none;will-change:transform,opacity}
+#tag{opacity:0;bottom:4%}
+@media(max-width:700px){#word{top:24%}#rig{bottom:22%;width:96vw}#tag{bottom:11%}.sheet{width:30%;border-width:3px}}
+/* clients: two moving rows */
+.clients{margin-top:44px;display:grid;gap:18px}
+.marq{overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
+.marq ul{display:flex;width:max-content;margin:0;padding:8px 0;list-style:none;animation:marq 40s linear infinite}
+.marq.rev ul{animation-direction:reverse}
+.marq:hover ul{animation-play-state:paused}
+.marq li{width:230px;height:140px;margin-right:18px;background:#fff;border:1px solid var(--line);display:grid;place-items:center;padding:20px;transition:transform .5s var(--ease),border-color .5s,box-shadow .5s}
+.marq li:hover{transform:translateY(-6px);border-color:var(--gold);box-shadow:0 14px 30px rgba(75,16,33,.14)}
+.marq img{max-width:100%;width:auto;height:100px;object-fit:contain}
+@keyframes marq{to{transform:translateX(-50%)}}
+@media(max-width:600px){.marq li{width:160px;height:104px;margin-right:12px;padding:14px}.marq img{height:74px}}
+@media(prefers-reduced-motion:reduce){#word,#tag{opacity:1}.sheet{display:none}.marq{-webkit-mask:none;mask:none}.marq ul{flex-wrap:wrap;width:auto;justify-content:center;gap:12px}.marq li{margin:0}.marq li[aria-hidden]{display:none}}
